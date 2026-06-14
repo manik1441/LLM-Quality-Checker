@@ -15,7 +15,7 @@ from openai import OpenAI
 load_dotenv(dotenv_path=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 load_dotenv()
 
-OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "nex-agi/nex-n2-pro:free")
+OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "")
 
 client = OpenAI(
     api_key=os.getenv("OPENROUTER_API_KEY", "not-configured"),
